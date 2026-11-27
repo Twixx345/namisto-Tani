@@ -1,0 +1,6 @@
+{
+  "name": "Намисто Тані — Ювелірна біжутерія класу люкс",
+  "description": "Інтернет-бутик витончених прикрас «Намисто Тані»: медичне золото, срібло 925 проби з родіюванням та люксова фурнітура.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
